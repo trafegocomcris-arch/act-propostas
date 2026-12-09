@@ -65,7 +65,7 @@ h1,h2,.ser{font-family:Fraunces,Georgia,serif;font-weight:700;letter-spacing:-.0
 .tap{position:absolute;inset:0;z-index:10;display:flex}.tap div{flex:1}.tap div:last-child{flex:2}
 .cta{position:relative;z-index:30;align-self:flex-start;min-height:52px;padding:0 26px;border:0;border-radius:40px;font:800 17px Outfit,system-ui,sans-serif;cursor:pointer;background:var(--escuro);color:var(--clara)}
 canvas#fx{position:absolute;inset:0;z-index:15;pointer-events:none;width:100%;height:100%}
-@media (max-height:700px){.slide{gap:11px;padding-top:calc(env(safe-area-inset-top) + 76px)}.big{font-size:clamp(40px,13vw,60px)}.mid{font-size:clamp(24px,7.2vw,32px)}.p{font-size:15.5px}}
+@media (max-height:700px){.card{padding:12px 14px;gap:8px;border-radius:20px}.card h3{font-size:18px}.card .g{gap:6px}.card .g b{font-size:17px}.card .g span{font-size:11px}.card footer{padding-top:6px}.slide{gap:11px;padding-top:calc(env(safe-area-inset-top) + 76px)}.big{font-size:clamp(40px,13vw,60px)}.mid{font-size:clamp(24px,7.2vw,32px)}.p{font-size:15.5px}}
 </style>
 <div class="stage"><div class="phone" id="ph" style="--logo:url()">
   <div class="bars" id="bars"></div>
@@ -246,7 +246,7 @@ function music(on){try{if(on){if(!ac){ac=new (window.AudioContext||window.webkit
 document.getElementById('go').addEventListener('click',e=>{e.stopPropagation();started=true;music(true);show(1)});
 document.getElementById('again').addEventListener('click',e=>{e.stopPropagation();show(1)});
 document.getElementById('cp').addEventListener('click',async e=>{e.stopPropagation();const m=document.getElementById('cpm');
-  try{await navigator.clipboard.writeText("Nosso 2026 com a ACT: 2.047 conversas pelos anúncios. Obrigado a cada cliente que escolheu a Dr. José Wilthon! ✨");m.textContent='Resumo copiado. É só colar na legenda.'}catch(_){m.textContent='Não deu para copiar aqui. Tire um print do card.'}});
+  try{await navigator.clipboard.writeText("Nosso 2026 com a ACT: 2.047 conversas pelos anúncios. Obrigado a cada paciente que confiou no Dr. José Wilthon! ✨");m.textContent='Resumo copiado. É só colar na legenda.'}catch(_){m.textContent='Não deu para copiar aqui. Tire um print do card.'}});
 document.getElementById('snd').addEventListener('click',e=>{e.stopPropagation();music(!mus)});
 const pz=document.getElementById('pz');pz.addEventListener('click',e=>{e.stopPropagation();paused=!paused;pz.textContent=paused?'▶':'❚❚'});
 let held=false,hold=0;
