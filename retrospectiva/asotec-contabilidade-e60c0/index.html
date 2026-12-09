@@ -110,7 +110,7 @@ canvas#fx{position:absolute;inset:0;z-index:15;pointer-events:none;width:100%;he
 <section class="slide escuro" data-t="7500">
   <p class="k r">E isso virou contato de cliente.</p>
   <p class="big shine r" style="color:var(--destaque)"><span data-n="97"></span></p>
-  <p class="p r">contatos de interessados: 79 conversas no WhatsApp e 18 cadastros no Check-up Fiscal.</p>
+  <p class="p r">contatos pelo Meta: 79 conversas no WhatsApp e 18 cadastros no Check-up Fiscal.</p>
   <p class="note r">De outubro a 8 de dezembro, segundo o Meta.</p>
 </section>
 <section class="slide suave" data-t="7000">
@@ -148,10 +148,16 @@ canvas#fx{position:absolute;inset:0;z-index:15;pointer-events:none;width:100%;he
   <h2 class="mid r">O que construímos juntos</h2>
   <ul class="lst r"><li><span><b>Página exclusiva para a saúde</b> (saude.asotec.pro), feita para médicos, dentistas e fisioterapeutas.</span></li><li><span><b>Check-up Fiscal</b>: um teste de 9 perguntas que capta o contato e avisa a equipe no WhatsApp na hora.</span></li><li><span><b>Google Meu Negócio organizado</b>: uma única ficha oficial, sem endereço duplicado.</span></li><li><span><b>Google Ads e Meta Ads no ar</b>, com rastreamento para medir cada contato.</span></li><li><span><b>Criativos de impacto e ASOTEC NEWS</b>, além do plano completo de Instagram e 12 roteiros de vídeo.</span></li></ul>
 </section>
+<section class="slide escuro" data-t="9000">
+  <p class="k r">E tem mais: Google 🔎</p>
+  <h2 class="mid r">Quem procura contador no Google também chegou até vocês</h2>
+  <div class="kpis r"><div><b>37</b><span>contatos pelo Google</span></div><div><b>32</b><span>cliques no WhatsApp da página da saúde</span></div><div><b>508</b><span>cliques nos anúncios</span></div><div><b>8.558</b><span>vezes na tela de quem buscou</span></div></div>
+  <p class="note r">Também vieram 4 cadastros no Check-up e 1 ligação. Foram R$ 1.266 investidos no Google, de 8 de setembro a 9 de dezembro. Somando Meta e Google, são 134 contatos em três meses.</p>
+</section>
 <section class="slide escuro" data-t="11000" data-fx="conf">
   <p class="k r">O que deu muito certo</p>
   <h2 class="mid r">Nossa receita de sucesso até aqui</h2>
-  <ul class="lst r"><li><span><b>"Diagnóstico antes da multa"</b> foi o anúncio campeão: falar do medo concreto traz conversa.</span></li><li><span><b>O ângulo jurídico + contábil</b> também puxou conversa, mostrando o diferencial de ter advogado na equipe.</span></li><li><span><b>O Check-up Fiscal</b> já trouxe <b>18 cadastros</b> só pelos anúncios do Meta, de gente que quer entender a própria situação.</span></li></ul>
+  <ul class="lst r"><li><span><b>"Diagnóstico antes da multa"</b> foi o anúncio campeão: falar do medo concreto traz conversa.</span></li><li><span><b>O ângulo jurídico + contábil</b> também puxou conversa, mostrando o diferencial de ter advogado na equipe.</span></li><li><span><b>O Check-up Fiscal</b> já trouxe <b>22 cadastros</b> (18 pelo Meta e 4 pelo Google) de gente que quer entender a própria situação.</span></li><li><span><b>No Google, a página da saúde funcionou</b>: 32 pessoas clicaram para chamar no WhatsApp.</span></li></ul>
 </section>
 <section class="slide noite" data-t="11500">
   <p class="k r">Sem esconder nada: onde aprendemos</p>
@@ -244,7 +250,7 @@ function music(on){try{if(on){if(!ac){ac=new (window.AudioContext||window.webkit
 document.getElementById('go').addEventListener('click',e=>{e.stopPropagation();started=true;music(true);show(1)});
 document.getElementById('again').addEventListener('click',e=>{e.stopPropagation();show(1)});
 document.getElementById('cp').addEventListener('click',async e=>{e.stopPropagation();const m=document.getElementById('cpm');
-  try{await navigator.clipboard.writeText("Nosso 2026 com a ACT: 97 contatos pelos anúncios. Obrigado a cada cliente que escolheu a ASOTEC Contabilidade! ✨");m.textContent='Resumo copiado. É só colar na legenda.'}catch(_){m.textContent='Não deu para copiar aqui. Tire um print do card.'}});
+  try{await navigator.clipboard.writeText("Nossos primeiros meses com a ACT: 134 contatos pelos anúncios no Meta e no Google, página nova para a saúde e o Check-up Fiscal no ar. Obrigado, ASOTEC! ✨");m.textContent='Resumo copiado. É só colar na legenda.'}catch(_){m.textContent='Não deu para copiar aqui. Tire um print do card.'}});
 document.getElementById('snd').addEventListener('click',e=>{e.stopPropagation();music(!mus)});
 const pz=document.getElementById('pz');pz.addEventListener('click',e=>{e.stopPropagation();paused=!paused;pz.textContent=paused?'▶':'❚❚'});
 let held=false,hold=0;
