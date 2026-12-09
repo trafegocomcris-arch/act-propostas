@@ -8,7 +8,7 @@
    "novo": false,
    "gasto": 4925.84,
    "principal": 588.0,
-   "kb": 126
+   "kb": 195
   },
   {
    "slug": "asotec-contabilidade",
@@ -18,7 +18,7 @@
    "novo": true,
    "gasto": 1675.55,
    "principal": 97,
-   "kb": 114
+   "kb": 149
   },
   {
    "slug": "bello-lar",
@@ -28,7 +28,7 @@
    "novo": false,
    "gasto": 4584.55,
    "principal": 774.0,
-   "kb": 94
+   "kb": 130
   },
   {
    "slug": "bia-z",
@@ -38,7 +38,7 @@
    "novo": false,
    "gasto": 17805.36,
    "principal": 4375.0,
-   "kb": 110
+   "kb": 195
   },
   {
    "slug": "bliss-acai-the",
@@ -48,7 +48,7 @@
    "novo": false,
    "gasto": 9311.02,
    "principal": 2025.0,
-   "kb": 144
+   "kb": 222
   },
   {
    "slug": "cacto-de-prata",
@@ -58,7 +58,7 @@
    "novo": false,
    "gasto": 81952.06,
    "principal": 1131993.62,
-   "kb": 102
+   "kb": 107
   },
   {
    "slug": "delmont-store",
@@ -68,7 +68,7 @@
    "novo": true,
    "gasto": 2714.61,
    "principal": 854.0,
-   "kb": 116
+   "kb": 176
   },
   {
    "slug": "dr-jose-wilthon",
@@ -78,7 +78,7 @@
    "novo": false,
    "gasto": 13289.73,
    "principal": 2047.0,
-   "kb": 131
+   "kb": 147
   },
   {
    "slug": "dra-maiara-olenchi",
@@ -88,7 +88,7 @@
    "novo": true,
    "gasto": 2540.55,
    "principal": 295.0,
-   "kb": 196
+   "kb": 218
   },
   {
    "slug": "dra-samira-lourenco",
@@ -108,7 +108,7 @@
    "novo": false,
    "gasto": 5730.56,
    "principal": 1291.0,
-   "kb": 121
+   "kb": 180
   },
   {
    "slug": "ig-import-atacado",
@@ -118,7 +118,7 @@
    "novo": true,
    "gasto": 4252.14,
    "principal": 3274.0,
-   "kb": 128
+   "kb": 201
   },
   {
    "slug": "ig-import-jua",
@@ -128,7 +128,7 @@
    "novo": false,
    "gasto": 45413.02,
    "principal": 26345.0,
-   "kb": 150
+   "kb": 262
   },
   {
    "slug": "joao-e-maria-festas",
@@ -138,7 +138,7 @@
    "novo": false,
    "gasto": 7467.37,
    "principal": 5611.0,
-   "kb": 133
+   "kb": 282
   },
   {
    "slug": "lalo-petit",
@@ -148,7 +148,7 @@
    "novo": false,
    "gasto": 12648.24,
    "principal": 4777.0,
-   "kb": 125
+   "kb": 236
   },
   {
    "slug": "limas-gas",
@@ -158,7 +158,7 @@
    "novo": false,
    "gasto": 5200.9,
    "principal": 562.0,
-   "kb": 131
+   "kb": 163
   },
   {
    "slug": "limas-shopping",
@@ -168,7 +168,7 @@
    "novo": false,
    "gasto": 25531.63,
    "principal": 8497.0,
-   "kb": 122
+   "kb": 156
   },
   {
    "slug": "limas-variedades",
@@ -178,7 +178,7 @@
    "novo": false,
    "gasto": 17886.77,
    "principal": 6065.0,
-   "kb": 121
+   "kb": 179
   },
   {
    "slug": "mel-moura-joias",
@@ -188,7 +188,7 @@
    "novo": false,
    "gasto": 7811.58,
    "principal": 1915.0,
-   "kb": 132
+   "kb": 209
   },
   {
    "slug": "mix-norte-distribuidora",
@@ -198,7 +198,7 @@
    "novo": false,
    "gasto": 6614.74,
    "principal": 1214.0,
-   "kb": 149
+   "kb": 241
   },
   {
    "slug": "mix-norte-esplanada",
@@ -208,7 +208,7 @@
    "novo": false,
    "gasto": 4595.34,
    "principal": 837.0,
-   "kb": 161
+   "kb": 238
   },
   {
    "slug": "mix-norte-sao-pedro",
@@ -218,7 +218,7 @@
    "novo": false,
    "gasto": 4883.92,
    "principal": 794.0,
-   "kb": 157
+   "kb": 231
   },
   {
    "slug": "ouse-bm",
@@ -228,7 +228,7 @@
    "novo": false,
    "gasto": 3263.0,
    "principal": 1952.0,
-   "kb": 120
+   "kb": 177
   },
   {
    "slug": "padaria-nacional",
@@ -238,7 +238,7 @@
    "novo": false,
    "gasto": 9934.29,
    "principal": 1212.0,
-   "kb": 192
+   "kb": 271
   },
   {
    "slug": "principio-ativo-farma",
@@ -248,7 +248,7 @@
    "novo": false,
    "gasto": 17003.63,
    "principal": 7558.0,
-   "kb": 131
+   "kb": 254
   },
   {
    "slug": "pup-gel",
@@ -258,7 +258,7 @@
    "novo": false,
    "gasto": 3033.85,
    "principal": 320.0,
-   "kb": 179
+   "kb": 275
   },
   {
    "slug": "super-otica",
@@ -268,7 +268,7 @@
    "novo": false,
    "gasto": 3570.77,
    "principal": 341.0,
-   "kb": 120
+   "kb": 150
   },
   {
    "slug": "use-lua",
@@ -278,7 +278,7 @@
    "novo": false,
    "gasto": 32669.79,
    "principal": 87415.0,
-   "kb": 126
+   "kb": 208
   },
   {
    "slug": "uso-yndi",
