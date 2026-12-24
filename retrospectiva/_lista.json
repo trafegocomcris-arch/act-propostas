@@ -6,9 +6,9 @@
    "url": "https://trafegocomcris-arch.github.io/act-propostas/retrospectiva/aoh-7c55c/",
    "tipo": "mensagens",
    "novo": false,
-   "gasto": 5211.18,
-   "principal": 607.0,
-   "kb": 195
+   "gasto": 5422.51,
+   "principal": 618.0,
+   "kb": 229
   },
   {
    "slug": "asotec-contabilidade",
@@ -16,9 +16,9 @@
    "url": "https://trafegocomcris-arch.github.io/act-propostas/retrospectiva/asotec-contabilidade-e60c0/",
    "tipo": "mensagens",
    "novo": true,
-   "gasto": 1789.97,
-   "principal": 97,
-   "kb": 149
+   "gasto": 2044.73,
+   "principal": 99,
+   "kb": 150
   },
   {
    "slug": "bello-lar",
@@ -26,8 +26,8 @@
    "url": "https://trafegocomcris-arch.github.io/act-propostas/retrospectiva/bello-lar-cf2ef/",
    "tipo": "mensagens",
    "novo": false,
-   "gasto": 4875.83,
-   "principal": 816.0,
+   "gasto": 5139.4,
+   "principal": 861.0,
    "kb": 130
   },
   {
@@ -36,9 +36,9 @@
    "url": "https://trafegocomcris-arch.github.io/act-propostas/retrospectiva/bia-z-01eaa/",
    "tipo": "mensagens",
    "novo": false,
-   "gasto": 18223.6,
-   "principal": 4501.0,
-   "kb": 195
+   "gasto": 18496.09,
+   "principal": 4585.0,
+   "kb": 223
   },
   {
    "slug": "bliss-acai-the",
@@ -46,8 +46,8 @@
    "url": "https://trafegocomcris-arch.github.io/act-propostas/retrospectiva/bliss-acai-the-f60f3/",
    "tipo": "seguidores",
    "novo": false,
-   "gasto": 9653.94,
-   "principal": 2051.0,
+   "gasto": 9882.22,
+   "principal": 2077.0,
    "kb": 222
   },
   {
@@ -56,9 +56,9 @@
    "url": "https://trafegocomcris-arch.github.io/act-propostas/retrospectiva/cacto-de-prata-3ae42/",
    "tipo": "vendas",
    "novo": false,
-   "gasto": 84283.61,
-   "principal": 1148302.6,
-   "kb": 107
+   "gasto": 86278.34,
+   "principal": 1168272.28,
+   "kb": 134
   },
   {
    "slug": "delmont-store",
@@ -66,9 +66,9 @@
    "url": "https://trafegocomcris-arch.github.io/act-propostas/retrospectiva/delmont-store-172a6/",
    "tipo": "mensagens",
    "novo": true,
-   "gasto": 2978.14,
-   "principal": 922.0,
-   "kb": 176
+   "gasto": 3155.5,
+   "principal": 968.0,
+   "kb": 229
   },
   {
    "slug": "dr-jose-wilthon",
@@ -76,9 +76,9 @@
    "url": "https://trafegocomcris-arch.github.io/act-propostas/retrospectiva/dr-jose-wilthon-ef92d/",
    "tipo": "mensagens",
    "novo": false,
-   "gasto": 13623.29,
-   "principal": 2083.0,
-   "kb": 147
+   "gasto": 13877.37,
+   "principal": 2084.0,
+   "kb": 204
   },
   {
    "slug": "dra-maiara-olenchi",
@@ -86,9 +86,9 @@
    "url": "https://trafegocomcris-arch.github.io/act-propostas/retrospectiva/dra-maiara-olenchi-38dee/",
    "tipo": "mensagens",
    "novo": true,
-   "gasto": 2964.67,
+   "gasto": 2965.0,
    "principal": 348.0,
-   "kb": 248
+   "kb": 296
   },
   {
    "slug": "dra-samira-lourenco",
@@ -96,9 +96,9 @@
    "url": "https://trafegocomcris-arch.github.io/act-propostas/retrospectiva/dra-samira-lourenco-32c96/",
    "tipo": "mensagens",
    "novo": true,
-   "gasto": 3932.67,
-   "principal": 338.0,
-   "kb": 179
+   "gasto": 4082.45,
+   "principal": 365.0,
+   "kb": 235
   },
   {
    "slug": "gracilene-boutique",
@@ -106,9 +106,9 @@
    "url": "https://trafegocomcris-arch.github.io/act-propostas/retrospectiva/gracilene-boutique-eb592/",
    "tipo": "mensagens",
    "novo": false,
-   "gasto": 6041.32,
-   "principal": 1380.0,
-   "kb": 180
+   "gasto": 6225.56,
+   "principal": 1436.0,
+   "kb": 245
   },
   {
    "slug": "ig-import-atacado",
@@ -116,9 +116,9 @@
    "url": "https://trafegocomcris-arch.github.io/act-propostas/retrospectiva/ig-import-atacado-90568/",
    "tipo": "mensagens",
    "novo": true,
-   "gasto": 4603.96,
-   "principal": 3561.0,
-   "kb": 201
+   "gasto": 4846.51,
+   "principal": 3749.0,
+   "kb": 300
   },
   {
    "slug": "ig-import-jua",
@@ -126,9 +126,9 @@
    "url": "https://trafegocomcris-arch.github.io/act-propostas/retrospectiva/ig-import-jua-df49a/",
    "tipo": "mensagens",
    "novo": false,
-   "gasto": 46362.43,
-   "principal": 26993.0,
-   "kb": 262
+   "gasto": 47041.13,
+   "principal": 27567.0,
+   "kb": 275
   },
   {
    "slug": "joao-e-maria-festas",
@@ -138,7 +138,7 @@
    "novo": false,
    "gasto": 7467.37,
    "principal": 5611.0,
-   "kb": 282
+   "kb": 250
   },
   {
    "slug": "lalo-petit",
@@ -146,39 +146,9 @@
    "url": "https://trafegocomcris-arch.github.io/act-propostas/retrospectiva/lalo-petit-fd6a9/",
    "tipo": "mensagens",
    "novo": false,
-   "gasto": 13047.9,
-   "principal": 4978.0,
-   "kb": 236
-  },
-  {
-   "slug": "limas-gas",
-   "nome": "Lima's Gás",
-   "url": "https://trafegocomcris-arch.github.io/act-propostas/retrospectiva/limas-gas-f8269/",
-   "tipo": "mensagens",
-   "novo": false,
-   "gasto": 5200.9,
-   "principal": 562.0,
-   "kb": 163
-  },
-  {
-   "slug": "limas-shopping",
-   "nome": "Shopping Lima's",
-   "url": "https://trafegocomcris-arch.github.io/act-propostas/retrospectiva/limas-shopping-5f8e3/",
-   "tipo": "mensagens",
-   "novo": false,
-   "gasto": 25531.63,
-   "principal": 8497.0,
-   "kb": 156
-  },
-  {
-   "slug": "limas-variedades",
-   "nome": "Lima's Variedades",
-   "url": "https://trafegocomcris-arch.github.io/act-propostas/retrospectiva/limas-variedades-82e87/",
-   "tipo": "mensagens",
-   "novo": false,
-   "gasto": 17886.77,
-   "principal": 6065.0,
-   "kb": 179
+   "gasto": 13320.35,
+   "principal": 5088.0,
+   "kb": 220
   },
   {
    "slug": "mel-moura-joias",
@@ -186,9 +156,9 @@
    "url": "https://trafegocomcris-arch.github.io/act-propostas/retrospectiva/mel-moura-joias-b3f86/",
    "tipo": "mensagens",
    "novo": false,
-   "gasto": 8101.14,
-   "principal": 2137.0,
-   "kb": 209
+   "gasto": 8476.53,
+   "principal": 2303.0,
+   "kb": 219
   },
   {
    "slug": "mix-norte-distribuidora",
@@ -196,9 +166,9 @@
    "url": "https://trafegocomcris-arch.github.io/act-propostas/retrospectiva/mix-norte-distribuidora-55dc1/",
    "tipo": "mensagens",
    "novo": false,
-   "gasto": 6762.38,
-   "principal": 1249.0,
-   "kb": 241
+   "gasto": 7043.8,
+   "principal": 1331.0,
+   "kb": 276
   },
   {
    "slug": "mix-norte-esplanada",
@@ -206,8 +176,8 @@
    "url": "https://trafegocomcris-arch.github.io/act-propostas/retrospectiva/mix-norte-esplanada-f5035/",
    "tipo": "mensagens",
    "novo": false,
-   "gasto": 4765.06,
-   "principal": 871.0,
+   "gasto": 4885.72,
+   "principal": 898.0,
    "kb": 238
   },
   {
@@ -216,9 +186,9 @@
    "url": "https://trafegocomcris-arch.github.io/act-propostas/retrospectiva/mix-norte-sao-pedro-0ba77/",
    "tipo": "mensagens",
    "novo": false,
-   "gasto": 5112.09,
-   "principal": 862.0,
-   "kb": 231
+   "gasto": 5260.09,
+   "principal": 905.0,
+   "kb": 253
   },
   {
    "slug": "ouse-bm",
@@ -226,9 +196,9 @@
    "url": "https://trafegocomcris-arch.github.io/act-propostas/retrospectiva/ouse-bm-930b1/",
    "tipo": "seguidores",
    "novo": false,
-   "gasto": 3496.26,
-   "principal": 2236.0,
-   "kb": 177
+   "gasto": 3656.04,
+   "principal": 2408.0,
+   "kb": 212
   },
   {
    "slug": "padaria-nacional",
@@ -236,9 +206,9 @@
    "url": "https://trafegocomcris-arch.github.io/act-propostas/retrospectiva/padaria-nacional-a1bd8/",
    "tipo": "mensagens",
    "novo": false,
-   "gasto": 10449.89,
-   "principal": 1310.0,
-   "kb": 271
+   "gasto": 10616.14,
+   "principal": 1351.0,
+   "kb": 347
   },
   {
    "slug": "principio-ativo-farma",
@@ -246,9 +216,9 @@
    "url": "https://trafegocomcris-arch.github.io/act-propostas/retrospectiva/principio-ativo-farma-3bbe4/",
    "tipo": "seguidores",
    "novo": false,
-   "gasto": 17220.65,
-   "principal": 7802.0,
-   "kb": 254
+   "gasto": 17367.28,
+   "principal": 7957.0,
+   "kb": 239
   },
   {
    "slug": "pup-gel",
@@ -258,7 +228,7 @@
    "novo": false,
    "gasto": 3033.85,
    "principal": 320.0,
-   "kb": 275
+   "kb": 286
   },
   {
    "slug": "super-otica",
@@ -266,9 +236,9 @@
    "url": "https://trafegocomcris-arch.github.io/act-propostas/retrospectiva/super-otica-36618/",
    "tipo": "mensagens",
    "novo": false,
-   "gasto": 3914.36,
-   "principal": 356.0,
-   "kb": 150
+   "gasto": 4078.7,
+   "principal": 366.0,
+   "kb": 179
   },
   {
    "slug": "use-lua",
@@ -276,9 +246,9 @@
    "url": "https://trafegocomcris-arch.github.io/act-propostas/retrospectiva/use-lua-ff80f/",
    "tipo": "seguidores",
    "novo": false,
-   "gasto": 33570.58,
-   "principal": 88506.0,
-   "kb": 208
+   "gasto": 34161.07,
+   "principal": 89405.0,
+   "kb": 237
   },
   {
    "slug": "uso-yndi",
@@ -286,9 +256,9 @@
    "url": "https://trafegocomcris-arch.github.io/act-propostas/retrospectiva/uso-yndi-dc454/",
    "tipo": "seguidores",
    "novo": true,
-   "gasto": 520.18,
-   "principal": 506.0,
-   "kb": 73
+   "gasto": 658.85,
+   "principal": 720.0,
+   "kb": 150
   }
  ],
  "pendentes": []
